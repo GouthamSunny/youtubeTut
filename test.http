@@ -6,3 +6,29 @@ GET http://localhost:4004/odata/v4/catalog/Books
 ###
 
 GET http://localhost:4004/odata/v4/catalog/Books(16fd2706-8baf-433b-82eb-8c7fada847da)
+
+
+###
+POST  http://localhost:4004/odata/v4/catalog/Bookcraete
+Content-Type: application/json
+
+{
+
+  "title": "TESt 1",
+  "author": "Michael Brown",
+  "price": 21.75,
+  "stock": 20
+}
+
+
+###
+PATCH    http://localhost:4004/odata/v4/catalog/Bookcraete(01295dea-f1ca-426f-8f8b-c68b4a90372f)
+Content-Type: application/json
+
+{
+
+  "title": "Hello alll 5",
+  "author": "Michael Brown",
+  "price": 21.75,
+  "stock": 20
+}

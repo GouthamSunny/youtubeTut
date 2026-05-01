@@ -12,5 +12,16 @@
   "scripts": {
     "start": "cds-serve"
   },
+  "cds": {
+    "requires": {
+      "db": {
+        "kind": "sqlite",
+        "credentails": {
+          "url": "db/my-bookshop.sqlite"
+        },
+        "schema_evolution": "auto"
+      }
+    }
+  },
   "private": true
 }
